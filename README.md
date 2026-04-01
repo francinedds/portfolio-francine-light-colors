@@ -1,14 +1,12 @@
 # Portfólio 
 
-Este é o meu portfólio pessoal desenvolvido em **React.js**, com foco em **animações suaves**, **design responsivo** e **modo claro/escuro**.  
-O projeto foi recentemente **refatorado** para separar cada seção em componentes independentes, tornando o código mais modular e de fácil manutenção.
+Este é o meu portfólio pessoal desenvolvido em React.js. Com design moderno, clean e responsivo, focando em animações suaves.  
 
 ## Tecnologias utilizadas
 
 - **React.js**
 - **TailwindCSS**
 - **Framer Motion**
-- **Modo Dark/Light**
 - **Componentização e animações de transição**
 
 ## Estrutura do projeto
@@ -21,11 +19,6 @@ src/
 │   ├── Projects.jsx
 │   ├── ProjectCard.jsx
 │   └── Contact.jsx
-├── assets/
-│   ├── girl-tech-black.png
-│   ├── girl-tech-white.png
-│   ├── chat-black.png
-│   ├── chat-white.png
 ├── App.jsx
 ├── App.css
 └── main.jsx
@@ -34,7 +27,6 @@ src/
 ## Funcionalidades principais
 
 - Transições animadas entre seções (usando Framer Motion).
-- Alternância entre modo claro e escuro, com persistência no localStorage.
 - Layout responsivo, adaptado para dispositivos móveis.
 - Navegação intuitiva com botões e setas laterais.
 - Organização do código em componentes reutilizáveis.
