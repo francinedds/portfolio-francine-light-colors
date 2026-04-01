@@ -1,6 +1,7 @@
 # Portfólio 
 
 Este é o meu portfólio pessoal desenvolvido em React.js. Com design moderno, clean e responsivo, focando em animações suaves.  
+Design do projeto no [Figma](https://www.figma.com/design/j2HPhQgbK99rgw7X5oYIwp/Portfolio-Light-Colors?node-id=0-1&p=f&t=Yn79K7n6iRR8tmj5-0).
 
 ## Tecnologias utilizadas
 
