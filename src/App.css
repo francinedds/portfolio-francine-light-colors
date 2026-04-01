@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+:root {
+  --bg-color: #e5eaf5;
+  --primary-color: #9eacd3;
+  --secondary-color: #edc6cb;
+  --tertiary-color: #c8d6f3;
+  --text-color: #fff;
+  --primary-font: "Outfit", sans-serif;
+  --secondary-font: "Poppins", sans-serif;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: var(--bg-color);
+  overflow-x: hidden;
+}
+
+.app {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: var(--primary-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem 0;
+  z-index: 10;
+}
+
+.header button {
+  background: none;
+  border: none;
+  font-family: var(--secondary-font);
+  color: var(--text-color);
+  cursor: pointer;
+  font-size: 1rem;
+  position: relative; /* Necessário para posicionar o ::after */
+}
+
+.header button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+.header button:hover::after {
+  width: 100%;
+}
+
+.slider {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding-top: 2rem; */
+  box-sizing: border-box;
+  position: relative;
+}
+
+.section {
+  width: 100vw;
+  min-height: 100vh;
+  height: auto;
+  padding: 6rem 2rem 2rem 2rem;
+  /* espaço pra header fixo */
+  background: var(--bg-color);
+  font-family: var(--secondary-font);
+  color: var(--primary-color);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-family: "Beiruti", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.button-cv {
+  margin-top: 25px;
+  background: none;
+  border: 3px solid;
+  border-image-slice: 1;
+  border-image-source: linear-gradient(45deg, #9eacd3, #edc6cb);
+  font-family: var(--secondary-font);
+  color: var(--primary-color);
+  font-weight: 500;
+  padding: 8px 80px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.button-cv:hover {
+  border-image-source: linear-gradient(-45deg, #9eacd3, #edc6cb);
+}
+
+.nav-arrows {
+  position: fixed;
+  bottom: 2rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.arrow-button {
+  margin-top: 20px;
+  padding: 5px 40px;
+  font-size: 14px;
+  color: var(--text-color);
+  font-weight: 400;
+  border: 1px solid #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease;
+  cursor: pointer;
+}
+
+.arrow-button:hover {
+  scale: 1.1;
+  transition: 0.3s ease-in-out;
+}
+
+.button-social {
+  display: flex;
+  flex-direction: row;  
+  gap: 8px;
+  margin-top: 25px;
+  background: none;
+  border: 2px solid;
+  border-image-slice: 1;
+  border-image-source: linear-gradient(45deg, #9eacd3, #edc6cb);
+  font-family: var(--secondary-font);
+  color: var(--primary-color);
+  font-weight: 500;
+  padding: 6px 100px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.button-social:hover {
+  border-image-source: linear-gradient(-45deg, #9eacd3, #edc6cb);
+}
+
+.projects-card {
+  color: var(--primary-color);
+  border: 2px solid transparent;
+  background-image:
+    linear-gradient(var(--bg-color), var(--bg-color)),
+    linear-gradient(-45deg, var(--primary-color), var(--secondary-color));
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .app {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .slider {
+    align-items: flex-start;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .section {
+    padding-top: 8rem;
+    justify-content: flex-start;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .button-cv {
+    padding: 8px 40px;
+    width: 60%;
+  }
+
+  .button-social {
+    padding: 6px 20px;
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+  }
+}
